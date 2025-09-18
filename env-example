@@ -1,0 +1,4 @@
+OPENAI_API_KEY=""
+HF_TOKEN=""
+API_BASE_URL=https://7f27cdb35904.ngrok-free.app #http://localhost:8000
+OLLAMA_URL=http://localhost:11434 #http://localhost:11434
